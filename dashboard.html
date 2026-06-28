@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GymPro | Dashboard</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="hero-header dashboard-header">
+    <div class="container">
+      <nav class="nav-bar">
+        <a class="nav-logo" href="/">GymPro</a>
+        <div>
+          <a href="/">Home</a>
+          <a href="/membership.html">Plans</a>
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+        </div>
+      </nav>
+      <div class="hero-content hero-content-small">
+        <h1 id="greeting">Welcome back!</h1>
+        <p>Track your membership, view gym details, and manage your account.</p>
+        <form action="/logout" method="POST">
+          <button class="btn btn-primary" type="submit">Logout</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section-gap">
+    <section class="info-grid">
+      <article>
+        <h2>Member Profile</h2>
+        <p>Username: <strong id="username">—</strong></p>
+        <p>Name: <strong id="fullName">—</strong></p>
+        <p>Email: <strong id="email">—</strong></p>
+        <p>Phone: <strong id="phone">—</strong></p>
+        <p>Plan: <strong id="plan">—</strong></p>
+      </article>
+      <article>
+        <h2>Gym Experience</h2>
+        <p>Access classes, trainers, diet plans, and more from one secure membership dashboard.</p>
+      </article>
+      <article>
+        <h2>Next Steps</h2>
+        <p>Explore our daily schedule, join live classes, and stay motivated with new gym challenges.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="/dashboard.js"></script>
+</body>
+</html>
